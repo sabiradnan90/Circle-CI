@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Adnan Sabir — CV</title>
+<style>
+/* -------------------- Base (keeps original desktop look) -------------------- */
+:root{
+  --accent:#0a4a8a;
+  --bg:#f2f4f7;
+  --card:#ffffff;
+  --muted:#666;
+  --text:#222;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: "Arial", Helvetica, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+.container{
+  width:85%;
+  max-width:1000px;
+  margin:30px auto;
+  background:var(--card);
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* Header */
+.header-top{
+  display:flex;
+  align-items:flex-start;
+  gap:20px;
+  flex-wrap:wrap;
+}
+.title-block{
+  flex:1 1 360px;
+}
+h1{
+  margin:0;
+  font-size:36px;
+  color:var(--accent);
+  text-transform:uppercase;
+  letter-spacing:1.5px;
+}
+.meta-block{
+  flex:0 0 260px;
+  font-size:14px;
+  color:var(--muted);
+}
+.meta-block p{ margin:6px 0; }
+
+/* Section headings */
+h2{
+  margin:26px 0 6px 0;
+  color:var(--accent);
+  font-size:20px;
+  padding-left:10px;
+  border-left:5px solid var(--accent);
+}
+
+/* Generic sections */
+.section{ margin-top:12px; }
+.sub-title{ color:#333; font-weight:700; font-size:16px; margin-top:6px; }
+
+/* Skills grid */
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+  margin-top:8px;
+}
+
+/* Work / job styling */
+.job{
+  margin:12px 0;
+}
+.job .job-title{ font-weight:700; color:var(--accent); font-size:16px; margin:0; }
+.job .job-meta{ color:var(--muted); font-size:14px; margin:4px 0 8px 0; }
+.job ul{ margin:6px 0 0 18px; }
+
+/* Table for languages */
+.lang-table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:8px;
+}
+.lang-table td{ padding:8px; border:1px solid #ddd; font-size:14px; }
+
+/* Links */
+a{ color:var(--accent); text-decoration:none; word-break:break-all; }
+
+/* small footer page marks like PDF */
+.pdf-page{
+  font-size:12px;
+  color:var(--muted);
+  margin-top:10px;
+}
+
+/* -------------------- Responsive fixes (non-intrusive) -------------------- */
+@media (max-width:900px){
+  .container{ width:92%; padding:22px; }
+}
+@media (max-width:600px){
+  .title-block{ flex-basis:100%; text-align:left; }
+  .meta-block{ flex-basis:100%; }
+  h1{ font-size:28px; text-align:left; }
+  .skills-grid{ grid-template-columns:1fr; }
+  body{ font-size:15px; }
+  .job .job-title{ font-size:15px; }
+  .job .job-meta{ font-size:13px; }
+}
+@media (max-width:400px){
+  .container{ padding:14px; }
+  h1{ font-size:22px; }
+  h2{ font-size:18px; }
+  body{ font-size:14px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- Header / contact -->
+  <div class="header-top">
+    <div class="title-block">
+      <h1>ADNAN SABIR</h1>
+      <div style="margin-top:8px; color:var(--muted);">
+        <strong>ABOUT ME</strong>
+        <p style="margin:6px 0 0 0; max-width:70ch;">
+          Aspiring DevOps Engineer with a strong foundation in cloud computing, automation, and Linux systems, eager to
+          apply hands-on skills in real-world projects. Proficient in deploying and managing Linux servers, containerization
+          with Docker, and infrastructure automation using Terraform and Ansible. Experienced in designing and implementing AWS
+          and Azure cloud solutions and developing CI/CD pipelines with GitHub Actions and GitLab CI/CD. Skilled in monitoring
+          and performance optimization using Prometheus, Grafana, and the ELK Stack. With a background in IT support, networking,
+          and system administration, I bring a practical blend of operational and cloud expertise. Passionate about automation,
+          scalability, and continuous improvement, and driven to build secure, efficient, and high-performing cloud environments.
+        </p>
+      </div>
+    </div>
+
+    <div class="meta-block">
+      <p><strong>Nationality:</strong> Pakistani</p>
+      <p><strong>Place of birth:</strong> Swat</p>
+      <p><strong>Gender:</strong> Male</p>
+      <p><strong>Phone number:</strong> (+39) 3515686015</p>
+      <p><strong>Email:</strong> <a href="mailto:sabiradnan00@gmail.com">sabiradnan00@gmail.com</a></p>
+      <p><strong>WhatsApp:</strong> +393515686015</p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/adnan-sabir-88a5b2376/">https://www.linkedin.com/in/adnan-sabir-88a5b2376/</a></p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/sabiradnan90/sabiradnan90.github.io">https://github.com/sabiradnan90/sabiradnan90.github.io</a></p>
+      <p><strong>Website:</strong> <a href="https://www.sabiradnancv.online/">https://www.sabiradnancv.online/</a></p>
+      <p><strong>Home:</strong> Rosemolenstraat 70 A, 1502ph Zaandam (Netherlands)</p>
+    </div>
+  </div>
+
+  <div class="pdf-page">1 / 4</div>
+
+  <!-- Technical Skills -->
+  <h2>TECHNICAL SKILLS</h2>
+  <div class="section">
+    <div class="skills-grid">
+      <div><strong>Cloud & Infrastructure</strong><br>AWS (EC2, S3, Lambda, API Gateway, DynamoDB), Azure</div>
+      <div><strong>IaC & Automation</strong><br>Terraform, Ansible, Bash scripting, Cron jobs</div>
+      <div><strong>Containerization</strong><br>Docker, Docker hub, Harbor Registry</div>
+      <div><strong>CI/CD & Version Control</strong><br>Git, GitHub, GitLab, GitHub Actions, GitLab CI/CD</div>
+      <div><strong>Monitoring & Logging</strong><br>Prometheus, Grafana, ELK Stack (Elasticsearch, Kibana)</div>
+      <div><strong>Web Servers & Networking</strong><br>Nginx, Apache, DNS setup</div>
+      <div><strong>Web & Database Technologies</strong><br>HTML, CSS, JavaScript, React, SQL</div>
+      <div><strong>Operating Systems</strong><br>Linux (Ubuntu), Windows</div>
+    </div>
+  </div>
+
+  <h2>SOFT SKILLS</h2>
+  <div class="section">
+    <p class="sub-title">Collaboration & Teamwork</p>
+    <p>Works effectively within cross-functional teams, with strong collaboration and presentation skills to achieve shared goals</p>
+
+    <p class="sub-title">Problem-Solving & Project Coordination</p>
+    <p>Skilled at identifying issues, analyzing root causes, and organizing tasks to ensure timely project delivery</p>
+
+    <p class="sub-title">Continuous Learning & Adaptability</p>
+    <p>Passionate about exploring new tools and technologies, and quick to adjust to changing environments and workflows</p>
+  </div>
+
+  <div class="pdf-page">2 / 4</div>
+
+  <!-- Work Experience -->
+  <h2>WORK EXPERIENCE</h2>
+
+  <div class="job">
+    <p class="job-title">Adan Institute of Technology – Islamabad, Pakistan</p>
+    <p class="job-meta">City: Islamabad | Country: Pakistan — <strong>DevOps intern</strong> [ 15/08/2025 – Current ]</p>
+    <ul>
+      <li>Deployed and managed Linux web servers using Nginx, ensuring secure, stable, and optimized environments.</li>
+      <li>Automated routine tasks with Bash scripting and cron jobs, enhancing system reliability and performance.</li>
+      <li>Built and managed Docker containers, created custom images, and implemented a private Docker Harbor registry for secure image storage and management.</li>
+      <li>Designed and deployed AWS infrastructure (EC2, S3, Load Balancer, Auto Scaling, Lambda, API Gateway, DynamoDB) and configured CloudFront with SSL for global, secure content delivery.</li>
+      <li>Implemented Infrastructure as Code (IaC) using Terraform and Ansible, enabling automated provisioning, configuration management, and consistent environment deployment.</li>
+      <li>Developed and maintained CI/CD pipelines using GitHub Actions and GitLab CI/CD, streamlining automated builds, testing, and deployments.</li>
+      <li>Utilized Prometheus, Grafana, and the ELK Stack for system monitoring, performance visualization, and centralized logging.</li>
+      <li>Applied Version Control Systems (Git, GitHub, GitLab) for source management, collaboration, and workflow automation.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <p class="job-title">Cognizant – Amsterdam, Netherlands</p>
+    <p class="job-meta">City: Amsterdam | Country: Netherlands — <strong>Information Technology Help Desk Support</strong> [ 01/05/2024 – 30/04/2025 ]</p>
+    <ul>
+      <li>Providing technical assistance to end-users for hardware, software, and network issues.</li>
+      <li>Troubleshooting computer systems, applications, and connectivity problems.</li>
+      <li>Installing, configuring, and maintaining IT equipment and software.</li>
+      <li>Responding to tickets or support requests, documenting solutions, and escalating issues when necessary.</li>
+      <li>Assisting with IT-related queries and ensuring timely resolution to minimize downtime.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <p class="job-title">Deliveroo – Milan, Italy</p>
+    <p class="job-meta">City: Milan | Country: Italy — <strong>Inventory & Operations Coordinator</strong> [ 01/04/2023 – 30/03/2024 ]</p>
+    <ul>
+      <li>Managed inventory and warehouse operations, coordinated order processing and dispatch, and improved workflow efficiency through better organizational systems.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <p class="job-title">Foodinho SRL – Milan, Italy</p>
+    <p class="job-meta">City: Milan | Country: Italy — <strong>Supply Chain Coordinator</strong> [ 01/01/2022 – 31/03/2023 ]</p>
+    <ul>
+      <li>Planned and managed logistics and distribution operations, optimizing workflows to ensure timely deliveries and improved supply chain efficiency.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <p class="job-title">Hemmersbach – Milan, Italy</p>
+    <p class="job-meta">City: Milan | Country: Italy — <strong>Desktop support technician</strong> [ 01/01/2019 – 30/12/2021 ]</p>
+    <ul>
+      <li>Provided technical support and resolved network issues, including system deployment, monitoring and installed, configured Cisco routers, switches, firewalls, and supported Office 365 tools.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <p class="job-title">Telenor – Swat, Pakistan</p>
+    <p class="job-meta">City: Swat | Country: Pakistan — <strong>Radio access network engineer</strong> [ 01/02/2016 – 30/04/2018 ]</p>
+    <ul>
+      <li>Monitored signals in tribal areas, prepared reports, troubleshot cellular technology and resolved radio network issues.</li>
+    </ul>
+  </div>
+
+  <div class="pdf-page">3 / 4</div>
+
+  <!-- Education -->
+  <h2>EDUCATION AND TRAINING</h2>
+  <div class="section">
+    <ul>
+      <li><strong>Bachelor of Science (BS) in Computer Science</strong> — University of Swat [ 01/11/2011 – 20/01/2016 ] <br>City: Swat | Country: Pakistan | Website: <a href="https://uswat.edu.pk/">https://uswat.edu.pk/</a></li>
+      <li><strong>Bachelor of Education (B.Ed)</strong> — University of Peshawar [ 01/06/2016 – 22/12/2017 ] <br>City: Peshawar | Country: Pakistan | Website: <a href="https://www.uop.edu.pk/">https://www.uop.edu.pk/</a> | Final grade: B</li>
+      <li><strong>Trainee – Web Development</strong> — IT Excellence Center Khyber Pakhtunkhwa [ 01/06/2016 – 30/12/2016 ] <br>City: Chakdara | Country: Pakistan</li>
+    </ul>
+  </div>
+
+  <h2>HONOURS AND AWARDS</h2>
+  <div class="section">
+    <p>[ 04/02/2022 ] University of Swat — <strong>Gold medalist</strong> Awarded with Gold medal for securing first position in BS computer science</p>
+  </div>
+
+  <h2>PROJECTS</h2>
+  <div class="section">
+    <p class="sub-title">Portfolio Website Deployment</p>
+    <p>[ 25/09/2025 – 03/10/2025 ]</p>
+    <ul>
+      <li>Developed a responsive portfolio website hosted on AWS S3 and delivered via CloudFront.</li>
+      <li>Built a serverless backend with AWS Lambda, API Gateway, and DynamoDB to track visitor counts.</li>
+      <li>Automated infrastructure provisioning with Terraform and deployment via GitHub Actions CI/CD pipeline.</li>
+      <li>Gained hands-on experience with serverless architecture, infrastructure as code, and cloud monitoring.</li>
+    </ul>
+    <p>Link: <a href="https://medium.com/@sabiradnan00/from-code-to-cloud-my-journey-through-the-aws-cloud-resume-challenge-e5509ce640a3">Medium article</a></p>
+  </div>
+
+  <div class="section">
+    <p class="sub-title">Fuel station management system (Final year project)</p>
+    <p>[ 01/06/2016 – 10/01/2017 ]</p>
+    <ul>
+      <li>Built a fuel station management system using PHP Laravel, HTML, and SQL for inventory, sales, and transaction tracking.</li>
+      <li>Designed user-friendly interfaces and implemented secure, efficient backend integration.</li>
+    </ul>
+  </div>
+
+  <div class="pdf-page">4 / 4</div>
+
+  <!-- Languages -->
+  <h2>LANGUAGE SKILLS</h2>
+  <table class="lang-table">
+    <tr><td><strong>Mother tongue(s)</strong></td><td>Pashto</td></tr>
+    <tr><td><strong>English</strong></td><td>LISTENING B2 &nbsp; READING B2 &nbsp; WRITING B2 &nbsp; SPOKEN PRODUCTION B2 &nbsp; SPOKEN INTERACTION B2</td></tr>
+    <tr><td><strong>Italian</strong></td><td>LISTENING A2 &nbsp; READING A2 &nbsp; WRITING A2 &nbsp; SPOKEN PRODUCTION A2 &nbsp; SPOKEN INTERACTION A2</td></tr>
+  </table>
+
+  
+</div>
+</body>
+</html>
